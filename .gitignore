@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Debug / Temporary
+k10plus_debug.xml
+k10plus_explain.xml
+debug_k10plus.py
+test_jisc.py
+decade_stats.json
+scratch/
+
+# Gemini / Antigravity
+.gemini/
